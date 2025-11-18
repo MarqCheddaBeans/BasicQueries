@@ -1,0 +1,4 @@
+SELECT
+	DISTINCT title
+FROM
+	employees
